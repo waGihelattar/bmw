@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Velora G 580 | VELORA</title>
+  <meta name="description" content="Discover the Velora G 580 luxury SUV.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Sora:wght@300;400;500;600;700&display=swap"
+    rel="stylesheet"
+  >
+  <link rel="stylesheet" href="../css/main.css">
+  <link rel="stylesheet" href="../css/detail.css">
+  <script defer src="../js/data.js"></script>
+  <script defer src="../js/site.js"></script>
+  <script defer src="../js/detail.js"></script>
+</head>
+<body data-car="velora-g580">
+  <header class="site-header">
+    <div class="nav-primary shell">
+      <a class="brand" href="../index.html" aria-label="VELORA homepage">
+        <img src="../assets/logo.svg" alt="VELORA logo placeholder">
+        <span>
+          VELORA
+          <small>Automotive Atelier</small>
+        </span>
+      </a>
+
+      <form class="search-form" id="detail-search-form" role="search">
+        <label class="sr-only" for="detail-search-input">Search cars</label>
+        <input
+          id="detail-search-input"
+          name="search"
+          type="search"
+          placeholder="Search the fleet"
+          autocomplete="off"
+        >
+        <button type="submit">Search</button>
+      </form>
+    </div>
+
+    <nav class="nav-secondary shell" id="nav-secondary" aria-label="Primary sections">
+      <a href="../index.html#vehicles">Vehicles</a>
+      <a href="../index.html#art-culture">Art &amp; Culture</a>
+      <a href="../index.html#sustainability">Sustainability</a>
+      <a href="../index.html#design">Design</a>
+      <a href="../index.html#innovation">Innovation</a>
+      <a href="../index.html#exclusive">Exclusive</a>
+    </nav>
+  </header>
+
+  <main class="detail-main">
+    <section class="detail-hero shell">
+      <div class="detail-copy" data-reveal>
+        <a class="back-link" href="../index.html#vehicles">Back to homepage</a>
+        <p class="eyebrow" id="detail-category"></p>
+        <h1 id="detail-title"></h1>
+        <p id="detail-tagline"></p>
+        <p id="detail-description"></p>
+        <div class="quick-specs" id="quick-specs"></div>
+      </div>
+
+      <div class="detail-visual" data-reveal>
+        <img id="detail-image" src="" alt="">
+      </div>
+    </section>
+
+    <section class="section shell" data-reveal>
+      <div class="section-heading">
+        <p class="eyebrow">Specifications</p>
+        <h2>Luxury SUV comfort with commanding presence.</h2>
+      </div>
+      <div class="spec-grid" id="spec-grid"></div>
+    </section>
+
+    <section class="section shell" data-reveal>
+      <div class="story-grid">
+        <article class="story-panel">
+          <p class="eyebrow">Model Overview</p>
+          <h2>Space, authority, and premium calm in one body.</h2>
+          <p id="detail-story"></p>
+        </article>
+
+        <aside class="highlight-panel">
+          <p class="eyebrow">Signature Features</p>
+          <h3>What defines this model.</h3>
+          <ul class="highlight-list" id="highlight-list"></ul>
+        </aside>
+      </div>
+    </section>
+
+    <section class="section shell" data-reveal>
+      <div class="section-heading">
+        <p class="eyebrow">Gallery</p>
+        <h2>Scenes from the luxury SUV experience.</h2>
+      </div>
+      <div class="detail-gallery" id="detail-gallery"></div>
+    </section>
+
+    <section class="section shell" data-reveal>
+      <div class="cta-card">
+        <div>
+          <p class="eyebrow">Next Step</p>
+          <h2>Browse more VELORA models.</h2>
+          <p>Head back to the homepage to search the rest of the collection and compare body styles.</p>
+        </div>
+        <a class="button" href="../index.html#vehicles">Back to Fleet</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer shell">
+    <p>VELORA Automotive Atelier</p>
+    <p>Luxury automotive graduation project concept</p>
+    <p>&copy; <span id="year"></span> All rights reserved.</p>
+  </footer>
+</body>
+</html>

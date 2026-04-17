@@ -1,0 +1,24 @@
+<svg width="1200" height="900" viewBox="0 0 1200 900" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="120" y1="70" x2="1060" y2="840" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#141A20"/>
+      <stop offset="0.5" stop-color="#080A0D"/>
+      <stop offset="1" stop-color="#040506"/>
+    </linearGradient>
+    <linearGradient id="car" x1="260" y1="320" x2="860" y2="660" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#E7EBEF"/>
+      <stop offset="0.45" stop-color="#98A0A8"/>
+      <stop offset="1" stop-color="#2B3037"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="900" fill="url(#bg)"/>
+  <ellipse cx="620" cy="700" rx="360" ry="46" fill="#000" fill-opacity="0.6"/>
+  <circle cx="462" cy="634" r="64" fill="#090B0D"/>
+  <circle cx="462" cy="634" r="34" fill="#727B84"/>
+  <circle cx="790" cy="634" r="64" fill="#090B0D"/>
+  <circle cx="790" cy="634" r="34" fill="#727B84"/>
+  <path d="M246 608L246 586L304 562L392 492C448 452 504 434 620 430H754C840 432 900 454 974 512L1032 548C1062 566 1074 578 1074 610V624H246V608Z" fill="url(#car)"/>
+  <path d="M340 554C426 452 510 424 768 424C886 426 956 452 1026 544" stroke="white" stroke-opacity="0.58" stroke-width="4" stroke-linecap="round"/>
+  <path d="M274 594L328 582" stroke="#9AD4FF" stroke-opacity="0.8" stroke-width="6" stroke-linecap="round"/>
+  <path d="M984 578L1038 590" stroke="#FFB38A" stroke-opacity="0.7" stroke-width="6" stroke-linecap="round"/>
+</svg>

@@ -1,0 +1,19 @@
+<svg width="1200" height="900" viewBox="0 0 1200 900" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="130" y1="80" x2="1020" y2="840" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#1B2128"/>
+      <stop offset="0.52" stop-color="#0B0E11"/>
+      <stop offset="1" stop-color="#050608"/>
+    </linearGradient>
+    <linearGradient id="panel" x1="210" y1="210" x2="930" y2="690" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#F0F4F7"/>
+      <stop offset="0.42" stop-color="#A3ACB5"/>
+      <stop offset="1" stop-color="#3D444C"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="900" fill="url(#bg)"/>
+  <path d="M214 640V312C214 274 244 244 282 244H864C942 244 988 268 1030 320V662H272C240 662 214 636 214 604V640Z" fill="url(#panel)"/>
+  <path d="M1030 320C954 332 910 372 864 438H1030V320Z" fill="#5B6570"/>
+  <path d="M286 620H926" stroke="white" stroke-opacity="0.18" stroke-width="4" stroke-linecap="round"/>
+  <path d="M280 300H640" stroke="white" stroke-opacity="0.42" stroke-width="6" stroke-linecap="round"/>
+</svg>

@@ -1,0 +1,22 @@
+<svg width="1200" height="900" viewBox="0 0 1200 900" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="120" y1="100" x2="1010" y2="860" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#191E24"/>
+      <stop offset="0.48" stop-color="#0B0D10"/>
+      <stop offset="1" stop-color="#050608"/>
+    </linearGradient>
+    <linearGradient id="seat" x1="214" y1="270" x2="820" y2="760" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#D5DADF"/>
+      <stop offset="0.5" stop-color="#8D949C"/>
+      <stop offset="1" stop-color="#2D333A"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="900" fill="url(#bg)"/>
+  <rect x="110" y="650" width="980" height="120" rx="30" fill="#11151A"/>
+  <rect x="160" y="400" width="280" height="280" rx="70" fill="url(#seat)"/>
+  <rect x="448" y="356" width="236" height="328" rx="66" fill="url(#seat)"/>
+  <rect x="692" y="374" width="224" height="300" rx="60" fill="url(#seat)"/>
+  <rect x="928" y="414" width="122" height="210" rx="34" fill="#20262D"/>
+  <path d="M160 384C298 318 490 286 768 290C924 292 1012 308 1076 340" stroke="white" stroke-opacity="0.14" stroke-width="4"/>
+  <rect x="180" y="150" width="840" height="70" rx="35" fill="white" fill-opacity="0.04"/>
+</svg>

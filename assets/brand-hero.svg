@@ -1,0 +1,49 @@
+<svg width="1600" height="980" viewBox="0 0 1600 980" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="210" y1="90" x2="1280" y2="930" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#1F262D"/>
+      <stop offset="0.45" stop-color="#0D1014"/>
+      <stop offset="1" stop-color="#060708"/>
+    </linearGradient>
+    <radialGradient id="glowA" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(470 280) rotate(28) scale(470 240)">
+      <stop stop-color="#C8D0D8" stop-opacity="0.28"/>
+      <stop offset="1" stop-color="#C8D0D8" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowB" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(1260 170) rotate(128) scale(340 190)">
+      <stop stop-color="#8E96A0" stop-opacity="0.26"/>
+      <stop offset="1" stop-color="#8E96A0" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="body" x1="430" y1="360" x2="1220" y2="700" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#F0F3F6"/>
+      <stop offset="0.35" stop-color="#B7BFC8"/>
+      <stop offset="0.72" stop-color="#4B525B"/>
+      <stop offset="1" stop-color="#1C2127"/>
+    </linearGradient>
+    <linearGradient id="glass" x1="590" y1="422" x2="1050" y2="580" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#1D232A"/>
+      <stop offset="1" stop-color="#57616C"/>
+    </linearGradient>
+    <linearGradient id="rim" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#F5F7FA"/>
+      <stop offset="1" stop-color="#646D77"/>
+    </linearGradient>
+  </defs>
+  <rect width="1600" height="980" fill="url(#bg)"/>
+  <rect width="1600" height="980" fill="url(#glowA)"/>
+  <rect width="1600" height="980" fill="url(#glowB)"/>
+  <text x="118" y="168" fill="white" fill-opacity="0.07" font-family="Cormorant Garamond, serif" font-size="148" letter-spacing="18">VELORA</text>
+  <ellipse cx="830" cy="774" rx="470" ry="68" fill="#000" fill-opacity="0.54"/>
+  <ellipse cx="830" cy="772" rx="420" ry="36" fill="white" fill-opacity="0.05"/>
+  <circle cx="606" cy="704" r="86" fill="#0B0D10"/>
+  <circle cx="606" cy="704" r="48" fill="url(#rim)" fill-opacity="0.95"/>
+  <circle cx="1076" cy="704" r="86" fill="#0B0D10"/>
+  <circle cx="1076" cy="704" r="48" fill="url(#rim)" fill-opacity="0.95"/>
+  <path d="M380 656L380 620L470 590L570 500C606 468 664 448 738 444H1010C1108 448 1168 468 1232 526L1320 560C1368 578 1400 590 1400 638V656H380Z" fill="url(#body)"/>
+  <path d="M576 500C640 456 710 440 792 438H1014C1090 442 1148 464 1214 530H544C554 520 564 510 576 500Z" fill="url(#glass)"/>
+  <path d="M430 626H1380" stroke="white" stroke-opacity="0.12" stroke-width="4"/>
+  <path d="M516 590C632 468 720 430 978 430C1124 432 1196 456 1302 558" stroke="white" stroke-opacity="0.62" stroke-width="4" stroke-linecap="round"/>
+  <path d="M445 622L521 606" stroke="white" stroke-opacity="0.48" stroke-width="6" stroke-linecap="round"/>
+  <path d="M1266 604L1332 616" stroke="white" stroke-opacity="0.5" stroke-width="6" stroke-linecap="round"/>
+  <path d="M744 448L714 592" stroke="white" stroke-opacity="0.26" stroke-width="3"/>
+  <path d="M1012 448L1048 592" stroke="white" stroke-opacity="0.2" stroke-width="3"/>
+</svg>

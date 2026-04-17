@@ -1,0 +1,21 @@
+<svg width="1200" height="900" viewBox="0 0 1200 900" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="130" y1="90" x2="1000" y2="840" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#1A2027"/>
+      <stop offset="0.48" stop-color="#0B0E11"/>
+      <stop offset="1" stop-color="#050608"/>
+    </linearGradient>
+    <linearGradient id="metal" x1="220" y1="160" x2="920" y2="780" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#F0F3F6"/>
+      <stop offset="0.4" stop-color="#A2ABB5"/>
+      <stop offset="1" stop-color="#414850"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="900" fill="url(#bg)"/>
+  <rect x="172" y="150" width="360" height="600" rx="44" fill="url(#metal)"/>
+  <rect x="568" y="150" width="460" height="290" rx="44" fill="#14191F"/>
+  <rect x="568" y="468" width="460" height="282" rx="44" fill="#1D232A"/>
+  <path d="M248 220H454" stroke="white" stroke-opacity="0.42" stroke-width="6" stroke-linecap="round"/>
+  <path d="M618 238H970" stroke="white" stroke-opacity="0.14" stroke-width="4" stroke-linecap="round"/>
+  <path d="M618 558H970" stroke="white" stroke-opacity="0.14" stroke-width="4" stroke-linecap="round"/>
+</svg>

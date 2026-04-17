@@ -1,0 +1,40 @@
+<svg width="1600" height="900" viewBox="0 0 1600 900" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="210" y1="80" x2="1360" y2="860" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#1C232B"/>
+      <stop offset="0.46" stop-color="#0D1014"/>
+      <stop offset="1" stop-color="#060709"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(430 210) rotate(38) scale(410 230)">
+      <stop stop-color="#C0C7D0" stop-opacity="0.18"/>
+      <stop offset="1" stop-color="#C0C7D0" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="body" x1="420" y1="320" x2="1240" y2="700" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#EEF2F5"/>
+      <stop offset="0.32" stop-color="#BDC5CE"/>
+      <stop offset="0.7" stop-color="#58606A"/>
+      <stop offset="1" stop-color="#20252C"/>
+    </linearGradient>
+    <linearGradient id="glass" x1="574" y1="390" x2="1030" y2="580" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#182026"/>
+      <stop offset="1" stop-color="#5B6470"/>
+    </linearGradient>
+    <linearGradient id="rim" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#F5F7FA"/>
+      <stop offset="1" stop-color="#68717B"/>
+    </linearGradient>
+  </defs>
+  <rect width="1600" height="900" fill="url(#bg)"/>
+  <rect width="1600" height="900" fill="url(#glow)"/>
+  <ellipse cx="818" cy="726" rx="480" ry="62" fill="#000" fill-opacity="0.58"/>
+  <circle cx="610" cy="652" r="88" fill="#080A0C"/>
+  <circle cx="610" cy="652" r="48" fill="url(#rim)"/>
+  <circle cx="1094" cy="652" r="88" fill="#080A0C"/>
+  <circle cx="1094" cy="652" r="48" fill="url(#rim)"/>
+  <path d="M400 622L400 568L484 548L530 470C560 418 636 382 752 382H1052C1158 382 1222 408 1276 462L1360 522C1396 546 1410 562 1410 620V640H400V622Z" fill="url(#body)"/>
+  <path d="M548 468C602 412 678 392 790 390H1048C1140 392 1210 412 1272 462H548V468Z" fill="url(#glass)"/>
+  <path d="M430 600H1400" stroke="white" stroke-opacity="0.12" stroke-width="4"/>
+  <path d="M502 542C574 420 662 374 1030 374C1142 378 1226 396 1314 486" stroke="white" stroke-opacity="0.58" stroke-width="4" stroke-linecap="round"/>
+  <path d="M438 590L500 578" stroke="white" stroke-opacity="0.46" stroke-width="6" stroke-linecap="round"/>
+  <path d="M1306 580L1368 592" stroke="white" stroke-opacity="0.46" stroke-width="6" stroke-linecap="round"/>
+</svg>
